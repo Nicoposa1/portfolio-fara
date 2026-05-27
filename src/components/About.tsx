@@ -10,6 +10,8 @@ const highlights = [
   "Control financiero y manejo de caja",
   "Organización y optimización de procesos",
   "Comunicación efectiva con clientes y proveedores",
+  "Manejo avanzado de Google Workspace",
+  "Excel y Sheets para análisis de datos",
 ];
 
 export default function About() {
@@ -66,7 +68,10 @@ export default function About() {
               organización de operaciones, control de stock, manejo de recursos
               financieros y atención al cliente. Capacidad para supervisar
               personal, optimizar procesos administrativos y garantizar el
-              cumplimiento de objetivos organizacionales.
+              cumplimiento de objetivos organizacionales. Con dominio de
+              herramientas digitales como Google Workspace (Sheets, Drive, Docs,
+              Calendar y Gmail) y Microsoft Excel, orientada a la eficiencia y
+              la gestión documental moderna.
             </motion.p>
 
             {/* Highlights */}

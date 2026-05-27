@@ -72,8 +72,9 @@ export default function Hero() {
               transition={{ duration: 0.6, delay: 0.4 }}
               className="text-slate-500 text-lg leading-relaxed max-w-xl mb-8 mx-auto lg:mx-0"
             >
-              Experiencia en gestión administrativa, atención al cliente, control
-              de stock y coordinación de operaciones comerciales.
+              Experiencia en gestión administrativa, atención al cliente y
+              coordinación de operaciones. Manejo de Google Workspace,
+              Excel y herramientas de oficina modernas.
             </motion.p>
 
             {/* CTA Buttons */}
